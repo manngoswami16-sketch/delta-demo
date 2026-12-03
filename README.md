@@ -1,2 +1,2 @@
 # delta-demo
-first demo repo
+first demo repository
